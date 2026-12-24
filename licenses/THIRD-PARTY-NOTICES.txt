@@ -1,0 +1,36 @@
+MIT License
+
+Whisper - Copyright (c) 2022 OpenAI
+GigaAM v4 - Copyright (c) 2026 Giga
+CTC INT8 model and vocabulary from https://huggingface.co/istupakov/gigaam-v4-onnx
+Converted to ORT format for Windows ONNX Runtime 1.17.
+ort and ort-sys - Copyright (c) 2023-2026 pyke.io
+Copyright (c) 2020 Nicolas Bigaouette
+RustFFT and strength_reduce - Copyright (c) 2015 The RustFFT Developers
+transpose - Copyright (c) 2022 The transpose Developers
+primal-check - Copyright (c) 2014 Huon Wilson
+num-complex, num-integer and num-traits - Copyright (c) 2014 The Rust Project Developers
+smallvec - Copyright (c) 2018 The Servo Project Developers
+ndarray - Copyright (c) 2015 - 2021 Ulrik Sverdrup "bluss", Jim Turner, and ndarray developers
+matrixmultiply - Copyright (c) 2016 - 2023 Ulrik Sverdrup "bluss"
+Copyright (c) 2021 DutchGhost [constparse.rs]
+rawpointer - Copyright (c) 2015
+windows, windows-sys, windows-numerics and other windows-rs crates - Copyright (c) Microsoft Corporation.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
